@@ -2,6 +2,12 @@
 
 reviews:
   profile: assertive
+  # Test goldens are generated output, and test fixtures are inputs written
+  # to exercise one case, often on purpose badly. A reviewer's findings on
+  # either one are noise, so CodeRabbit skips any directory with those names.
+  path_filters:
+    - "!**/golden/**"
+    - "!**/fixtures/**"
   auto_review:
     enabled: true
     drafts: false
