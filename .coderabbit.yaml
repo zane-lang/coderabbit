@@ -8,6 +8,13 @@ reviews:
   path_filters:
     - "!**/golden/**"
     - "!**/fixtures/**"
+    # The compiler keeps two more sets of test inputs outside those
+    # directories: one Zane program per perf test, and one program with its
+    # expected output per memory probe.
+    - "!tests/perf/*/main.zn"
+    - "!tests/perf/*/arguments"
+    - "!tests/memory-probes/*/main.zn"
+    - "!tests/memory-probes/*.out"
   auto_review:
     enabled: true
     drafts: false
